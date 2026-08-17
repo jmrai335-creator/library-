@@ -1,0 +1,6 @@
+{
+  "name": "LIBRAIRIE ÉDUCATION+",
+  "description": "High-density retail management and point-of-sale system for bookshops and stationery stores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
